@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<!-- Coding By CodingNepal - www.codingnepalweb.com -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./images/title logo.png">
+    <title>(22) YouTube</title>
+    <!-- Linking Unicons For Icons -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="sidebar-hidden">
+    <div class="container">
+      <!-- Header / Navbar -->
+      <header>
+        <nav class="navbar">
+          <div class="nav-section nav-left">
+            <button class="nav-button menu-button">
+              <i class="uil uil-bars"></i>
+            </button>
+            <a href="#" class="nav-logo">
+              <img src="images/logo.png" alt="Logo" class="logo-image" />
+            </a>
+          </div>
+
+          <div class="nav-section">
+            <button class="nav-button search-back-button" id="search-back-button">
+              <i class="uil uil-arrow-left"></i>
+            </button>
+          </div>
+
+          <div class="nav-section nav-center">
+            <form action="#" class="search-form">
+              <input type="search" placeholder="Search" class="search-input" required />
+              <button class="nav-button search-button">
+                <i class="uil uil-search"></i>
+              </button>
+            </form>
+            <button class="nav-button mic-button">
+              <i class="uil uil-microphone"></i>
+            </button>
+          </div>
+
+          <div class="nav-section nav-right">
+            <button class="nav-button search-button" id="search-button">
+              <i class="uil uil-search"></i>
+            </button>
+            <button class="nav-button theme-button">
+              <i class="uil uil-moon"></i>
+            </button>
+            <img src="images/user.jpg" alt="User Image" class="user-image" />
+          </div>
+        </nav>
+      </header>
+
+      <!-- Main Layout -->
+      <main class="main-layout">
+        <div class="screen-overlay"></div>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <div class="nav-section nav-left">
+            <button class="nav-button menu-button">
+              <i class="uil uil-bars"></i>
+            </button>
+            <a href="#" class="nav-logo">
+              <img src="images/logo.png" alt="Logo" class="logo-image" />
+            </a>
+          </div>
+
+          <div class="links-container">
+            <div class="link-section">
+              <a href="https://www.youtube.com/" class="link-item"> <i class="uil uil-estate"></i> Home </a>
+              <a href="https://www.youtube.com/shorts/2on-SJI7N0E" class="link-item"> <i class="uil uil-video"></i> Shorts </a>
+              <a href="https://www.youtube.com/feed/subscriptions" class="link-item"> <i class="uil uil-tv-retro"></i> Subscriptions </a>
+            </div>
+            <div class="section-separator"></div>
+
+            <div class="link-section">
+              <h4 class="section-title">You</h4>
+              <a href="https://www.youtube.com/feed/you" class="link-item"> <i class="uil uil-user-square"></i> Your channel </a>
+              <a href="https://www.youtube.com/feed/history" class="link-item"> <i class="uil uil-history"></i> History </a>
+              <a href="https://www.youtube.com/playlist?list=WL" class="link-item"> <i class="uil uil-clock"></i> Watch later </a>
+            </div>
+            <div class="section-separator"></div>
+
+            <div class="link-section">
+              <h4 class="section-title">Explore</h4>
+              <a href="https://www.youtube.com/feed/trending?bp=6gQJRkVleHBsb3Jl" class="link-item"> <i class="uil uil-fire"></i> Trending </a>
+              <a href="https://www.youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ" class="link-item"> <i class="uil uil-music"></i> Music </a>
+              <a href="https://www.youtube.com/gaming" class="link-item"> <i class="uil uil-basketball"></i> Gaming </a>
+              <a href="https://www.youtube.com/channel/UCEgdi0XIXXZ-qJOFPf4JSKw" class="link-item"> <i class="uil uil-trophy"></i> Sports </a>
+            </div>
+            <div class="section-separator"></div>
+
+            <div class="link-section">
+              <h4 class="section-title">More from YouTube</h4>
+              <a href="https://www.youtube.com/premium" class="link-item"> <i class="uil uil-shield-plus"></i> YouTube Plus </a>
+              <a href="https://music.youtube.com/" class="link-item"> <i class="uil uil-headphones-alt"></i> YouTube Music </a>
+              <a href="https://www.youtubekids.com/?source=youtube_web" class="link-item"> <i class="uil uil-airplay"></i> YouTube Kids </a>
+            </div>
+            <div class="section-separator"></div>
+
+            <div class="link-section">
+              <a href="https://www.youtube.com/account" class="link-item"> <i class="uil uil-setting"></i> Settings </a>
+              <a href="https://www.youtube.com/reporthistory" class="link-item"> <i class="uil uil-file-medical-alt"></i> Report </a>
+              <a href="#" class="link-item"> <i class="uil uil-question-circle"></i> Help </a>
+              <a href="#" class="link-item"> <i class="uil uil-exclamation-triangle"></i> Feedback </a>
+            </div>
+          </div>
+        </aside>
+
+        <div class="content-wrapper">
+          <!-- Category List -->
+          <div class="category-list">
+            <button class="category-button active">All</button>
+            <button class="category-button">Music</button>
+            <button class="category-button">News</button>
+            <button class="category-button">Pakistani dramas</button>
+            <button class="category-button">Computer files</button>
+            <button class="category-button">Gaming</button>
+            <button class="category-button">Live</button>
+            <button class="category-button">Ghazal</button>
+            <button class="category-button">Coding</button>
+            <button class="category-button">Next.js</button>
+            <button class="category-button">Air force</button>
+            <button class="category-button">Web design</button>
+            <button class="category-button">HTML</button>
+            <button class="category-button">Tailwind</button>
+            <button class="category-button">CSS</button>
+            <button class="category-button">Express.js</button>
+          </div>
+
+          <!-- Video List -->
+          <div class="video-list">
+            <a href="https://youtu.be/xwxV6_nX2SI" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Birthday.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">8:30</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Responsive Birthday Gift Box By Using HTML and CSS / Birthday Gift Box Effects</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">109 Views • 8 months ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/IG81r2GzgTk" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Emreging.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">4:36</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Emerging Technology Trends #youtube #technology #ai #cybersecurity</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">812 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/VajMEvqWCcw" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Dont-Waste-Food.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">6:11</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Don't Waste Food #youtube #share #food #awareness</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">920 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/KoG71qWd_-k" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Smog.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">7:10</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Smog formation, hazards #smog #information #pollution In Urdu</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">1.4K Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/N5LdMA8f6ME" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Numeara-Saleem.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">2:59</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Namira Salim #spacetravel #space #pakistanzindabad</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">1K Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/mu8PuVp5cRE" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Depression.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">3:01</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Depression & its Treatment #health #youtube #subscribe #depression</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">970 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/BU6Qw5x2Fpo" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Natures Beauty.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">3:09</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Enjoy nature #nature #naturebeauty</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">916 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/0V3DqMGHHHw" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/English Alphabets.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">2:58</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">English language Alphabets for Kids #subscribe #kidsvideo #kidsworld</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">1.1k Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/aAmIxyMYy3U" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Tea and its Benefits.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">4:32</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Tea its benefits #tea #share #youtube</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">876 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/LbB_FowJYzk" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Emogi Rides.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">1:55</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Emoji Riddles #riddles #riddlegame #emoji</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">911 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/Xpp-7SRauqM" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/First aid.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">2:59</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">First Aid Tips #firstaid #viralvideo #health #tips</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">832 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/Hq8u1Lfir2Q" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/kids question.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">1:01</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Kids questions #kidsvideo #kids #trending</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">923 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/jcxTmkwDlT0" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/litter queen story.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">3:39</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Litter queen Urdu #urdufairytales #urdustories #youtube</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">793 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/eG92Lcpf0p8" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Heart Diseases.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">6:23</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Heart Disease #heart #trending #health #viralvideo</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">983 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/9K-wKfyTKyg" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Global Warming.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">9:21</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Global Warming #viralvideo #trending #share</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">1.4K Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/2F1nCUpS71w" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Zebra Crossing.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">2:27</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">#viral , #trending , #fitness, #viralvideo , #video, #zebra crossing,#roadtrip</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">1.1k Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/6DkMADt-lWo" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Balanced diet.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">3:27</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">Balanced Diet #viral #trending #fact #fitness #weight #health</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">917 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://youtu.be/GtnlPE7kXZ0" class="video-card">
+              <div class="thumbnail-container">
+                <img src="./images/Stress.png" alt="Video Thumbnail" class="thumbnail" />
+                <p class="duration">2:57</p>
+              </div>
+              <div class="video-info">
+                <img src="./images/user.jpg" alt="Channel Logo" class="icon" />
+                <div class="video-details">
+                  <h2 class="title">What is Stress? Stress Causes, Stress management tips.</h2>
+                  <p class="channel-name">7 stars square</p>
+                  <p class="views">781 Views • 1 year ago</p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Linking custom script -->
+    <script src="script.js"></script>
+  </body>
+</html>
